@@ -44,8 +44,6 @@ jobs:
 
       - uses: EndBug/add-and-commit@v10 # You can change this to use a specific version.
         with:
-          # The arguments for the `git add` command (see the paragraph below for more info)
-          # Default: '.'
           add: './bin/Release/net10.0/publish/wwwroot'
     
       - name: Setup Pages
@@ -60,3 +58,4 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+        
