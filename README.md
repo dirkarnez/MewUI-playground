@@ -5,6 +5,7 @@ dotnet new install Aprillz.MewUI.Templates
 dotnet add package Aprillz.MewUI
 dotnet add package Aprillz.MewUI.Platform.Browser
 dotnet add package Aprillz.MewUI.Backend.MewVG.Browser
+(Optional) dotnet add package Aprillz.MewUI.MewCharts
 dotnet new mewui-browser
 # <WasmBuildNative>true</WasmBuildNative> in .csproj
 dotnet run
