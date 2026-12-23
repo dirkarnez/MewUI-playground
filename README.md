@@ -6,7 +6,10 @@ dotnet add package Aprillz.MewUI
 dotnet add package Aprillz.MewUI.Platform.Browser
 dotnet add package Aprillz.MewUI.Backend.MewVG.Browser
 dotnet new mewui-browser
-<WasmBuildNative>true</WasmBuildNative> in .csproj
+# <WasmBuildNative>true</WasmBuildNative> in .csproj
 dotnet run
+dotnet clean && dotnet build && dotnet publish -c Release
+dotnet tool install -g dotnet-serve
+dotnet serve -d bin/Release/net10.0/publish/wwwroot -p 5123
 ```
 - https://andrewlock.net/running-dotnet-in-the-browser-without-blazor/

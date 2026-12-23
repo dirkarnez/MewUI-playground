@@ -11,7 +11,7 @@ MewVGBrowserBackend.Register();
 var clicks = new ObservableValue<int>(0);
 
 // RunAsync returns once the window is shown; the page's frame loop drives it from there.
-await Application.Create()
+await Application.Create().UseBrowser().UseMewVGWebGL()
     .BuildMainWindow(() => new Window()
         .Title("MewUI_playground")
         .Padding(16)
