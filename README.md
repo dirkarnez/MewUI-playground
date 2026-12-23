@@ -15,4 +15,6 @@ dotnet clean && dotnet build && dotnet publish -c Release
 dotnet tool install -g dotnet-serve
 dotnet serve -d bin/Release/net10.0/publish/wwwroot -p 5123
 ```
-- https://andrewlock.net/running-dotnet-in-the-browser-without-blazor/
+
+### Related tutorials
+- [Running .NET in the browser without Blazor](https://andrewlock.net/running-dotnet-in-the-browser-without-blazor/)
