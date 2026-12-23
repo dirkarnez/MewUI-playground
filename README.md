@@ -18,3 +18,4 @@ dotnet serve -d bin/Release/net10.0/publish/wwwroot -p 5123
 
 ### Related tutorials
 - [Running .NET in the browser without Blazor](https://andrewlock.net/running-dotnet-in-the-browser-without-blazor/)
+- [.NET on Web Workers | Microsoft Learn](https://learn.microsoft.com/en-us/aspnet/core/client-side/dotnet-on-webworkers?view=aspnetcore-11.0#create-the-net-webassembly-project)
